@@ -12,6 +12,5 @@ COPY public ./public
 RUN mkdir -p /data
 
 EXPOSE 3000
-VOLUME ["/data"]
 
 CMD ["node", "server.js"]
