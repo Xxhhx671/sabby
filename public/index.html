@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>sabby.run — чит для CS2</title>
+  <meta name="description" content="sabby.run — HvH чит для Counter-Strike 2: rage, legit, визуалы и инвентарь." />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css?v=21" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#top" aria-label="sabby.run">
+        <span class="logo-white">sabby</span><span class="logo-dot">.</span><span class="logo-purple">run</span>
+      </a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="#product">Продукт</a>
+        <a href="#shop">Магазин</a>
+      </nav>
+      <div class="header-actions">
+        <button class="btn btn-ghost" id="loginBtn" type="button">Войти</button>
+        <button class="btn btn-primary" id="registerBtn" type="button">Регистрация</button>
+        <button class="account-btn" id="accountBtn" type="button" hidden>
+          <span class="avatar avatar-sm" id="headerAvatar">S</span>
+          <span class="account-btn-nick" id="headerNick">nick</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="homeView">
+    <main id="top">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="eyebrow-dot"></span>Counter-Strike 2 · HvH</p>
+            <h1>Чит для CS2 <span class="accent">без лишнего</span></h1>
+            <p class="lead">
+              Rage, legit, визуалы и инвентарь в одном меню. Один тариф,
+              настройка под свой стиль.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#shop">Перейти в магазин</a>
+              <button class="btn btn-outline" id="heroAccountBtn" type="button">Создать аккаунт</button>
+            </div>
+            <dl class="specs">
+              <div>
+                <dt>Режимы</dt>
+                <dd>Rage / Legit</dd>
+              </div>
+              <div>
+                <dt>Визуалы</dt>
+                <dd>ESP, скины</dd>
+              </div>
+              <div>
+                <dt>Цена</dt>
+                <dd>200 ₽</dd>
+              </div>
+            </dl>
+          </div>
+          <figure class="hero-media">
+            <img src="assets/scene.webp" width="1200" height="675" alt="Кадр из Counter-Strike 2: игрок в проёме на карте Dust II" />
+            <figcaption>Dust II · игровой кадр</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="features" id="product">
+        <div class="container feature-grid">
+          <div class="feature">
+            <span class="feature-num">01</span>
+            <h3>Rage</h3>
+            <p>Настройка агрессии, хитбоксов и приоритетов целей.</p>
+          </div>
+          <div class="feature">
+            <span class="feature-num">02</span>
+            <h3>Legit</h3>
+            <p>Плавное наведение и аккуратные настройки под игру.</p>
+          </div>
+          <div class="feature">
+            <span class="feature-num">03</span>
+            <h3>Визуалы</h3>
+            <p>ESP, информация об игроках и отображение на карте.</p>
+          </div>
+          <div class="feature">
+            <span class="feature-num">04</span>
+            <h3>Инвентарь</h3>
+            <p>Изменение скинов и предметов в одном меню.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section shop" id="shop">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <p class="kicker">Магазин</p>
+              <h2>Тариф CS2</h2>
+            </div>
+            <button class="cart-btn" id="cartBtn" type="button" aria-label="Открыть корзину">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M3 4h2.2l2.3 11.2a2 2 0 0 0 2 1.6h7.6a2 2 0 0 0 2-1.55L21 8H6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="10" cy="20" r="1.4" fill="currentColor"/>
+                <circle cx="17.5" cy="20" r="1.4" fill="currentColor"/>
+              </svg>
+              <span>Корзина</span>
+              <span class="cart-count" id="cartCount">0</span>
+            </button>
+          </div>
+
+          <article class="product-card">
+            <div class="product-media">
+              <img src="assets/cs2-logo.svg" width="556" height="114" alt="Counter-Strike 2" />
+            </div>
+            <div class="product-info">
+              <h3>sabby.run — CS2</h3>
+              <p class="product-desc">
+                Доступ к читу для Counter-Strike 2. После оформления заявки
+                доступ выдаётся вручную.
+              </p>
+              <ul class="feature-list">
+                <li>Rage и Legit</li>
+                <li>Визуалы и инвентарь</li>
+                <li>Обновления под CS2</li>
+              </ul>
+              <div class="product-buy">
+                <div class="price"><span>200</span><small>₽</small></div>
+                <button class="btn btn-primary" id="buyBtn" type="button">В корзину</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span class="footer-logo">sabby<span class="logo-dot">.</span>run</span>
+        <span class="footer-copy">© 2026 sabby.run</span>
+      </div>
+    </footer>
+  </div>
+
+  <section class="account-view" id="accountView" hidden>
+    <div class="container">
+      <div class="account-head">
+        <div>
+          <p class="kicker">Личный кабинет</p>
+          <h1>Аккаунт</h1>
+        </div>
+        <button class="btn btn-outline btn-sm" id="backHomeBtn" type="button">На сайт</button>
+      </div>
+
+      <div class="account-layout">
+        <aside class="profile-card">
+          <div class="avatar avatar-lg" id="profileAvatar">S</div>
+          <h2 id="profileNick">nick</h2>
+          <p class="profile-email" id="profileEmail">email</p>
+          <span class="badge badge-ok">Аккаунт активен</span>
+          <dl class="profile-meta">
+            <div>
+              <dt>ID</dt>
+              <dd id="profileId">—</dd>
+            </div>
+            <div>
+              <dt>Регистрация</dt>
+              <dd id="profileCreated">—</dd>
+            </div>
+          </dl>
+          <button class="btn btn-ghost btn-sm btn-block" id="logoutBtn" type="button">Выйти из аккаунта</button>
+        </aside>
+
+        <div class="account-content">
+          <nav class="account-tabs" aria-label="Разделы кабинета">
+            <button class="account-tab is-active" type="button" data-panel="overview">Обзор</button>
+            <button class="account-tab" type="button" data-panel="orders">Заказы <span class="tab-badge" id="ordersBadge" hidden>0</span></button>
+            <button class="account-tab" type="button" data-panel="settings">Настройки</button>
+            <button class="account-tab" type="button" data-panel="admin" id="adminTab" hidden>Админ</button>
+          </nav>
+
+          <section class="account-panel" data-panel="overview">
+            <div class="stat-grid">
+              <div class="stat-card">
+                <span class="stat-label">Доступ к CS2</span>
+                <strong id="accessStatus">Не активирован</strong>
+                <p id="accessHint">Оформите заявку в магазине — доступ выдаётся вручную.</p>
+                <button class="btn btn-outline btn-sm" id="accountToShop" type="button">В магазин</button>
+              </div>
+              <div class="stat-card">
+                <span class="stat-label">Заявок</span>
+                <strong id="ordersCount">0</strong>
+                <p>Все заявки сохраняются в аккаунте.</p>
+              </div>
+            </div>
+            <div class="panel-block">
+              <h3>Последние события</h3>
+              <ul class="activity-list" id="activityList"></ul>
+            </div>
+          </section>
+
+          <section class="account-panel" data-panel="orders" hidden>
+            <div class="panel-block">
+              <h3>Мои заказы</h3>
+              <div id="ordersList"></div>
+            </div>
+          </section>
+
+          <section class="account-panel" data-panel="settings" hidden>
+            <form class="panel-block form-card" id="profileForm" novalidate>
+              <h3>Профиль</h3>
+              <label class="field">
+                <span>Ник</span>
+                <input id="profileNickInput" name="nick" type="text" maxlength="24" autocomplete="nickname" required />
+              </label>
+              <p class="form-msg" id="profileMsg" role="alert"></p>
+              <button class="btn btn-primary btn-sm" type="submit">
+                <span class="btn-label">Сохранить</span>
+                <span class="btn-spinner" aria-hidden="true"></span>
+              </button>
+            </form>
+
+            <form class="panel-block form-card" id="passwordForm" novalidate>
+              <h3>Смена пароля</h3>
+              <label class="field">
+                <span>Текущий пароль</span>
+                <input id="passCurrent" name="currentPassword" type="password" autocomplete="current-password" required />
+              </label>
+              <label class="field">
+                <span>Новый пароль</span>
+                <input id="passNew" name="newPassword" type="password" autocomplete="new-password" placeholder="Минимум 6 символов" required />
+              </label>
+              <label class="field">
+                <span>Повторите пароль</span>
+                <input id="passRepeat" name="repeatPassword" type="password" autocomplete="new-password" required />
+              </label>
+              <p class="form-msg" id="passwordMsg" role="alert"></p>
+              <button class="btn btn-primary btn-sm" type="submit">
+                <span class="btn-label">Обновить пароль</span>
+                <span class="btn-spinner" aria-hidden="true"></span>
+              </button>
+            </form>
+          </section>
+
+          <section class="account-panel" data-panel="admin" hidden>
+            <div class="panel-block admin-block">
+              <div class="admin-head">
+                <div>
+                  <h3>Инвайт-коды</h3>
+                  <p class="admin-hint">Код одноразовый. Нужен при регистрации новых аккаунтов.</p>
+                </div>
+                <div class="admin-controls">
+                  <select class="admin-select" id="inviteCount" aria-label="Сколько кодов создать">
+                    <option value="1">1</option>
+                    <option value="3">3</option>
+                    <option value="5">5</option>
+                    <option value="10">10</option>
+                  </select>
+                  <button class="btn btn-primary btn-sm" id="createInvitesBtn" type="button">Создать</button>
+                </div>
+              </div>
+              <p class="form-msg" id="adminMsg" role="alert"></p>
+              <div class="invite-list" id="inviteList"></div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="drawer-layer" id="cartLayer" hidden>
+    <div class="drawer-backdrop" data-cart-close></div>
+    <aside class="cart-drawer" role="dialog" aria-modal="true" aria-label="Корзина">
+      <div class="cart-head">
+        <span>Корзина</span>
+        <button class="icon-btn" id="cartClose" type="button" data-cart-close aria-label="Закрыть корзину">×</button>
+      </div>
+
+      <div class="cart-main" id="cartMain">
+        <div class="cart-body" id="cartBody"></div>
+        <div class="cart-foot">
+          <div class="cart-total-row">
+            <span>Итого</span>
+            <strong id="cartTotal">0 ₽</strong>
+          </div>
+          <button class="btn btn-primary btn-block" id="checkoutBtn" type="button">Оформить заявку</button>
+          <p class="cart-note">Оплата и выдача доступа — вручную после заявки.</p>
+        </div>
+      </div>
+
+      <div class="cart-success" id="cartSuccess" hidden>
+        <span class="success-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <h3>Заявка оформлена</h3>
+        <p class="cart-success-text" id="cartSuccessText"></p>
+        <button class="btn btn-primary btn-block" id="cartToAccount" type="button">Открыть кабинет</button>
+        <button class="btn btn-ghost btn-block" id="cartContinue" type="button">Продолжить покупки</button>
+      </div>
+    </aside>
+  </div>
+
+  <div class="modal-layer" id="authModal" hidden>
+    <div class="modal-backdrop" data-auth-close></div>
+    <div class="auth-card" id="authCard" data-mode="login" role="dialog" aria-modal="true" aria-label="Вход и регистрация">
+      <button class="icon-btn auth-close" type="button" data-auth-close aria-label="Закрыть">×</button>
+
+      <div class="auth-main">
+        <div class="auth-mobile-logo">
+          <span class="logo-white">sabby</span><span class="logo-dot">.</span><span class="logo-purple">run</span>
+        </div>
+
+        <div class="auth-tabs" role="tablist" aria-label="Вход или регистрация">
+          <span class="auth-tab-indicator" aria-hidden="true"></span>
+          <button class="auth-tab is-active" type="button" role="tab" aria-selected="true" data-mode="login">Вход</button>
+          <button class="auth-tab" type="button" role="tab" aria-selected="false" data-mode="register">Регистрация</button>
+        </div>
+
+        <form class="auth-form" id="loginForm" novalidate>
+          <label class="field">
+            <span>Почта</span>
+            <input id="loginEmail" name="email" type="email" autocomplete="email" inputmode="email" placeholder="you@mail.ru" required />
+          </label>
+          <label class="field">
+            <span>Пароль</span>
+            <span class="input-wrap">
+              <input id="loginPass" name="password" type="password" autocomplete="current-password" placeholder="••••••" required />
+              <button class="pw-toggle" type="button" data-toggle="loginPass" aria-label="Показать пароль">Показать</button>
+            </span>
+          </label>
+          <p class="form-msg" id="loginMsg" role="alert"></p>
+          <button class="btn btn-primary btn-block auth-submit" type="submit">
+            <span class="btn-label">Войти</span>
+            <span class="btn-spinner" aria-hidden="true"></span>
+          </button>
+          <p class="auth-switch">Нет аккаунта? <button type="button" data-mode-link="register">Создать</button></p>
+        </form>
+
+        <form class="auth-form" id="registerForm" hidden novalidate>
+          <label class="field">
+            <span>Ник</span>
+            <input id="regNick" name="nick" type="text" autocomplete="nickname" maxlength="24" placeholder="sabby" required />
+          </label>
+          <label class="field">
+            <span>Почта</span>
+            <input id="regEmail" name="email" type="email" autocomplete="email" inputmode="email" placeholder="you@mail.ru" required />
+          </label>
+          <label class="field">
+            <span>Пароль</span>
+            <span class="input-wrap">
+              <input id="regPass" name="password" type="password" autocomplete="new-password" placeholder="Минимум 6 символов" required />
+              <button class="pw-toggle" type="button" data-toggle="regPass" aria-label="Показать пароль">Показать</button>
+            </span>
+          </label>
+          <div class="strength" id="strength" aria-hidden="true">
+            <span class="strength-bar"></span>
+            <span class="strength-bar"></span>
+            <span class="strength-bar"></span>
+            <span class="strength-text" id="strengthText">Пароль</span>
+          </div>
+          <label class="field">
+            <span>Инвайт-код</span>
+            <input id="regInvite" name="inviteCode" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="SABBY-XXXX-XXXX" required />
+          </label>
+          <p class="form-msg" id="registerMsg" role="alert"></p>
+          <button class="btn btn-primary btn-block auth-submit" type="submit">
+            <span class="btn-label">Создать аккаунт</span>
+            <span class="btn-spinner" aria-hidden="true"></span>
+          </button>
+          <p class="auth-switch">Уже есть аккаунт? <button type="button" data-mode-link="login">Войти</button></p>
+        </form>
+      </div>
+
+      <aside class="auth-aside">
+        <div class="auth-aside-logo">
+          <span class="logo-white">sabby</span><span class="logo-dot">.</span><span class="logo-purple">run</span>
+        </div>
+        <div class="auth-aside-copy">
+          <p class="auth-aside-title">Аккаунт sabby.run</p>
+          <p class="auth-aside-text">Заявки, статус доступа и настройки профиля — в личном кабинете.</p>
+        </div>
+        <div class="signal-grid" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span><span></span><span></span>
+        </div>
+      </aside>
+
+      <div class="auth-success" id="authSuccess" aria-live="polite">
+        <svg class="success-check" viewBox="0 0 64 64" aria-hidden="true">
+          <circle cx="32" cy="32" r="28" fill="none" stroke="currentColor" stroke-width="3"/>
+          <path d="M19 33.5l8.5 8.5L45 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <h3 id="authSuccessTitle">Готово</h3>
+        <p id="authSuccessText"></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+
+  <script src="app.js?v=21" defer></script>
+</body>
+</html>
