@@ -1,0 +1,14 @@
+{
+  "name": "sabby-run",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "sabby.run — сайт с личным кабинетом, магазином и инвайт-кодами",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}
